@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "omi": {
+      "type": "http",
+      "url": "https://api.omi.me/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer proxy-injected"
+      }
+    }
+  }
+}
